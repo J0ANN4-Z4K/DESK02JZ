@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40498BD6-A2B1-480D-8826-6739ED713C0E}|CounterJZ4F\\CounterJZ4F.csproj|c:\\users\\y4min\\myprograms\\desk\\counterjz4f\\counterjz4f\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40498BD6-A2B1-480D-8826-6739ED713C0E}|CounterJZ4F\\CounterJZ4F.csproj|solutionrelative:counterjz4f\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40498BD6-A2B1-480D-8826-6739ED713C0E}|CounterJZ4F\\CounterJZ4F.csproj|c:\\users\\y4min\\myprograms\\desk\\counterjz4f\\counterjz4f\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40498BD6-A2B1-480D-8826-6739ED713C0E}|CounterJZ4F\\CounterJZ4F.csproj|solutionrelative:counterjz4f\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40498BD6-A2B1-480D-8826-6739ED713C0E}|CounterJZ4F\\CounterJZ4F.csproj|c:\\users\\y4min\\myprograms\\desk\\counterjz4f\\counterjz4f\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40498BD6-A2B1-480D-8826-6739ED713C0E}|CounterJZ4F\\CounterJZ4F.csproj|solutionrelative:counterjz4f\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40498BD6-A2B1-480D-8826-6739ED713C0E}|CounterJZ4F\\CounterJZ4F.csproj|c:\\users\\y4min\\myprograms\\desk\\counterjz4f\\counterjz4f\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40498BD6-A2B1-480D-8826-6739ED713C0E}|CounterJZ4F\\CounterJZ4F.csproj|solutionrelative:counterjz4f\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\CounterJZ4F\\AppShell.xaml",
+              "RelativeDocumentMoniker": "CounterJZ4F\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\CounterJZ4F\\AppShell.xaml",
+              "RelativeToolTip": "CounterJZ4F\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T14:26:50.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\CounterJZ4F\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "CounterJZ4F\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\CounterJZ4F\\AppShell.xaml.cs",
+              "RelativeToolTip": "CounterJZ4F\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:25:49.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\CounterJZ4F\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "CounterJZ4F\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\CounterJZ4F\\MainPage.xaml.cs",
+              "RelativeToolTip": "CounterJZ4F\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:18:04.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\CounterJZ4F\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CounterJZ4F\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\y4min\\myPrograms\\DESK\\CounterJZ4F\\CounterJZ4F\\MainPage.xaml",
+              "RelativeToolTip": "CounterJZ4F\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T14:17:58.065Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

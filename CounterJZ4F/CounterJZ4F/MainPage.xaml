@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:CounterJZ4F"
+             xmlns:components="clr-namespace:CounterJZ4F.Components"
+             x:Class="CounterJZ4F.MainPage">
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25"
+            Padding="30,0"
+            x:Name="CountersContainer"
+            VerticalOptions="Center">
+
+            <!-- CZĘŚĆ ZADANIA NA 2 -->
+            <!--<Label
+                x:Name="CounterText"
+                Text="Counter: 0"
+                FontSize="32"
+                HorizontalOptions="Start" />
+
+            <Button
+                x:Name="AddButton"
+                Text="+"
+                SemanticProperties.Hint="Adds one unit to the counter"
+                Clicked="AddClicked"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <Button
+                x:Name="RemoveButton"
+                Text="-"
+                SemanticProperties.Hint="Removes one unit from the counter"
+                Clicked="RemoveClicked"
+                FontSize="32"
+                HorizontalOptions="Center" /> -->
+
+            <Button
+                x:Name="AddCounterBtn"
+                Text="Add Counter"
+                FontSize="24"
+                Clicked="OnAddCounterClicked"
+                HorizontalOptions="Start" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
